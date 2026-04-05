@@ -1,4 +1,4 @@
-# Muhammed Muslih K — Portfolio
+# Muhammed Muslih — Portfolio
 
 Personal portfolio built with React + Tailwind CSS + Framer Motion.
 
