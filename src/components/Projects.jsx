@@ -101,7 +101,7 @@ function ProjectCard({ project, featured }) {
               </h3>
               {project.status === "In Progress" && (
                 <span className="px-2 py-0.5 text-xs font-mono text-teal-400 border border-teal-400/30 rounded-full bg-teal-400/5">
-                  In Progress
+                  Active Development
                 </span>
               )}
             </div>
@@ -109,7 +109,7 @@ function ProjectCard({ project, featured }) {
               {project.subtitle}
             </p>
           </div>
-          <div className="flex gap-3 flex-shrink-0">
+          <div className="flex gap-3 flex-shrink-0 items-center mt-1">
             <a
               href={project.github}
               target="_blank"
@@ -123,9 +123,10 @@ function ProjectCard({ project, featured }) {
                 href={project.live}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-slate-400 hover:text-teal-400 transition-colors"
+                className="flex items-center gap-1.5 px-3 py-1 rounded-md border border-slate-600 text-slate-300 hover:border-teal-400 hover:text-teal-400 transition-all duration-300 text-sm"
               >
-                <FiExternalLink size={18} />
+                Live
+                <FiExternalLink size={15} />
               </a>
             )}
           </div>

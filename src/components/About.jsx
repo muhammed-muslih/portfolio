@@ -28,7 +28,9 @@ export default function About() {
         >
           {/* Section heading */}
           <motion.div variants={item} className="mb-16">
-            <p className="font-mono text-teal-400 text-sm tracking-widest mb-3">01. About</p>
+            <p className="font-mono text-teal-400 text-sm tracking-widest mb-3">
+              01. About
+            </p>
             <h2 className="font-display font-bold text-4xl md:text-5xl text-white section-line">
               Who I Am
             </h2>
@@ -41,23 +43,36 @@ export default function About() {
                 {personalInfo.bio}
               </p>
               <p className="font-body text-slate-400 leading-relaxed mb-8">
-                I'm a self-driven developer who believes in building things the right way —
-                with clean architecture, thoughtful API design, and performance in mind.
-                Currently building <span className="text-teal-400 font-medium">CodeFlow</span>,
-                a real-time collaborative coding platform that's my most ambitious project to date.
+                I enjoy turning ideas into scalable products by combining
+                thoughtful backend architecture with modern frontend
+                development. I'm passionate about writing clean, maintainable
+                code and continuously improving my skills by building
+                real-world, production-style applications.
               </p>
 
               {/* Contact chips */}
               <div className="flex flex-col gap-3">
                 {[
                   { icon: <FiMapPin />, text: personalInfo.location },
-                  { icon: <FiMail />, text: personalInfo.email, href: `mailto:${personalInfo.email}` },
+                  {
+                    icon: <FiMail />,
+                    text: personalInfo.email,
+                    href: `mailto:${personalInfo.email}`,
+                  },
                   { icon: <FiPhone />, text: personalInfo.phone },
                 ].map(({ icon, text, href }) => (
-                  <div key={text} className="flex items-center gap-3 text-slate-400">
+                  <div
+                    key={text}
+                    className="flex items-center gap-3 text-slate-400"
+                  >
                     <span className="text-teal-400">{icon}</span>
                     {href ? (
-                      <a href={href} className="hover:text-teal-400 transition-colors">{text}</a>
+                      <a
+                        href={href}
+                        className="hover:text-teal-400 transition-colors"
+                      >
+                        {text}
+                      </a>
                     ) : (
                       <span>{text}</span>
                     )}
@@ -78,10 +93,15 @@ export default function About() {
                 ].map(({ number, label }) => (
                   <motion.div
                     key={label}
-                    whileHover={{ scale: 1.03, borderColor: "rgba(0,201,167,0.3)" }}
+                    whileHover={{
+                      scale: 1.03,
+                      borderColor: "rgba(0,201,167,0.3)",
+                    }}
                     className="glass rounded-xl p-5 border border-white/5 text-center transition-all duration-200"
                   >
-                    <p className="font-display font-bold text-3xl gradient-text mb-1">{number}</p>
+                    <p className="font-display font-bold text-3xl gradient-text mb-1">
+                      {number}
+                    </p>
                     <p className="font-body text-xs text-slate-400">{label}</p>
                   </motion.div>
                 ))}
@@ -94,16 +114,32 @@ export default function About() {
               >
                 <div className="flex items-center gap-2 mb-3">
                   <span className="w-2 h-2 rounded-full bg-teal-400 animate-pulse" />
-                  <span className="font-mono text-xs text-teal-400 tracking-widest">CURRENTLY BUILDING</span>
+                  <span className="font-mono text-xs text-teal-400 tracking-widest">
+                    CURRENTLY BUILDING
+                  </span>
                 </div>
-                <p className="font-display font-semibold text-white mb-1">CodeFlow</p>
+                <p className="font-display font-semibold text-white mb-1">
+                  Gatherly
+                </p>
                 <p className="font-body text-sm text-slate-400">
-                  A SaaS-style real-time collaborative coding platform with Socket.IO,
-                  GitHub OAuth, and layered backend architecture.
+                  A production-style venue booking and management platform
+                  featuring secure authentication, role-based access control,
+                  owner onboarding, and a draft-based moderation workflow for
+                  administrator approval.
                 </p>
                 <div className="mt-3 flex gap-2 flex-wrap">
-                  {["TypeScript", "Socket.IO", "JWT", "Argon2"].map((t) => (
-                    <span key={t} className="text-xs font-mono text-teal-400/70 bg-teal-400/5 px-2 py-1 rounded border border-teal-400/10">
+                  {[
+                    "TypeScript",
+                    "Node.js",
+                    "Redis",
+                    "MongoDB",
+                    "JWT",
+                    "Zod",
+                  ].map((t) => (
+                    <span
+                      key={t}
+                      className="text-xs font-mono text-teal-400/70 bg-teal-400/5 px-2 py-1 rounded border border-teal-400/10"
+                    >
                       {t}
                     </span>
                   ))}

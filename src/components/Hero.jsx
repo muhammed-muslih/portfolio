@@ -45,7 +45,7 @@ export default function Hero() {
           {/* Main heading */}
           <motion.div {...fadeUp(0.2)} className="mb-2">
             <p className="font-mono text-teal-400 text-sm tracking-widest mb-3">
-              Hi, I'm
+              HELLO, I'm
             </p>
             <h1 className="font-display font-bold text-5xl md:text-7xl text-white leading-tight">
               Muhammed
@@ -59,7 +59,7 @@ export default function Hero() {
             <div className="flex items-center gap-3 mt-4">
               <div className="w-8 h-px bg-teal-400" />
               <p className="font-display font-medium text-xl md:text-2xl text-slate-300">
-                Full Stack Developer
+                Full Stack Software Developer
               </p>
             </div>
           </motion.div>
@@ -69,22 +69,28 @@ export default function Hero() {
             {...fadeUp(0.45)}
             className="font-body text-slate-400 text-lg leading-relaxed max-w-xl mb-10"
           >
-            I build scalable web applications with clean architecture and
-            real-time capabilities — across the full stack.
+            I build scalable full-stack applications with secure backend
+            architectures, modern frontend experiences, and production-ready
+            REST APIs.
           </motion.p>
 
           {/* Tech stack chips */}
           <motion.div {...fadeUp(0.55)} className="flex flex-wrap gap-2 mb-10">
-            {["React", "Node.js", "TypeScript", "MongoDB", "Socket.IO"].map(
-              (tech) => (
-                <span
-                  key={tech}
-                  className="px-3 py-1 text-xs font-mono text-slate-400 glass rounded border border-white/5 hover:border-teal-400/30 hover:text-teal-400 transition-all duration-200"
-                >
-                  {tech}
-                </span>
-              ),
-            )}
+            {[
+              "React",
+              "TypeScript",
+              "Node.js",
+              "Express.js",
+              "MongoDB",
+              "Redis",
+            ].map((tech) => (
+              <span
+                key={tech}
+                className="px-3 py-1 text-xs font-mono text-slate-400 glass rounded border border-white/5 hover:border-teal-400/30 hover:text-teal-400 transition-all duration-200"
+              >
+                {tech}
+              </span>
+            ))}
           </motion.div>
 
           {/* CTA buttons */}
