@@ -9,7 +9,7 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/muhammed-muslih-k",
   github: "https://github.com/muhammed-muslih",
   portfolio: "https://muhammed-muslih.vercel.app",
-  resume: "/Muhammed_Muslih_Resume_2026.pdf",
+  resume: "/Muhammed_Muslih_Resume.pdf",
   availableForWork: true,
 };
 
